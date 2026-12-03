@@ -32,3 +32,5 @@ set fish_color_match bb9af7
 
 #set fish_pager_color_completion bb9af7
 #set fish_pager_color_prefix bb9af7
+
+set fish_greeting ""
